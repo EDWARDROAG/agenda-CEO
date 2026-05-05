@@ -1,0 +1,22 @@
+# Agenda Personal - Dependencias del Proyecto
+# Sistema de gestión personal estilo CEO
+
+# Core Framework
+python>=3.9
+
+# GUI - Tkinter incluido por defecto en Python
+
+# Utilidades opcionales (Fase F6+)
+# plyer==2.1.0  # Notificaciones del sistema
+# matplotlib==3.7.0  # Gráficos
+# reportlab==4.0.0  # Generación de PDFs
+
+# Development
+pytest>=7.0  # Testing framework alternativo
+black>=22.0  # Formateador de código
+flake8>=4.0  # Linter
+
+# Notes:
+# - Tkinter es parte de la instalación estándar de Python
+# - Storage JSON nativo, no requiere dependencias externas
+# - Logging también es nativo de Python

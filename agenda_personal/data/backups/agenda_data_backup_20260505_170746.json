@@ -1,0 +1,147 @@
+{
+  "tareas": [
+    {
+      "id": "db8f70e7-f240-4332-b42e-b93581c1fe8d",
+      "titulo": "Revisar propuesta cliente",
+      "descripcion": "Revisar y comentar propuesta del cliente X",
+      "proyecto_id": "901af062-321a-4cf9-a5a4-231afab8fe37",
+      "estado": "pendiente",
+      "prioridad": 5,
+      "energia_requerida": "media",
+      "tiempo_estimado": 60,
+      "tiempo_real": null,
+      "fecha_limite": "2026-05-06",
+      "etiquetas": [
+        "urgente",
+        "cliente"
+      ],
+      "recurrencia": null
+    },
+    {
+      "id": "0ac92e75-d35b-4243-b1e5-3bb4bb74a3d3",
+      "titulo": "Ejercicio matutino",
+      "descripcion": "30 minutos de ejercicio",
+      "proyecto_id": "b2ca2a97-94ea-4114-9850-6e1aa8ac24af",
+      "estado": "completada",
+      "prioridad": 3,
+      "energia_requerida": "alta",
+      "tiempo_estimado": 30,
+      "tiempo_real": 35,
+      "fecha_limite": "2026-05-05",
+      "etiquetas": [
+        "salud",
+        "rutina"
+      ],
+      "recurrencia": "diaria"
+    },
+    {
+      "id": "4d7ed8ab-2939-4da5-a511-3911b2fe4475",
+      "titulo": "Planificar sprint",
+      "descripcion": "PlanificaciÃ³n del prÃ³ximo sprint",
+      "proyecto_id": "901af062-321a-4cf9-a5a4-231afab8fe37",
+      "estado": "pendiente",
+      "prioridad": 4,
+      "energia_requerida": "alta",
+      "tiempo_estimado": 90,
+      "tiempo_real": null,
+      "fecha_limite": "2026-05-08",
+      "etiquetas": [
+        "planning",
+        "equipo"
+      ],
+      "recurrencia": "semanal"
+    },
+    {
+      "id": "cf4d64b9-7c42-4409-a38b-321010419d08",
+      "titulo": "Lectura capÃ­tulo libro",
+      "descripcion": "Leer un capÃ­tulo de 'HÃ¡bitos atÃ³micos'",
+      "proyecto_id": "b2ca2a97-94ea-4114-9850-6e1aa8ac24af",
+      "estado": "pendiente",
+      "prioridad": 2,
+      "energia_requerida": "baja",
+      "tiempo_estimado": 45,
+      "tiempo_real": null,
+      "fecha_limite": "2026-05-07",
+      "etiquetas": [
+        "aprendizaje",
+        "rutina"
+      ],
+      "recurrencia": "diaria"
+    }
+  ],
+  "proyectos": [
+    {
+      "id": "901af062-321a-4cf9-a5a4-231afab8fe37",
+      "nombre": "Proyecto Trabajo",
+      "descripcion": "Tareas relacionadas con el trabajo",
+      "area": "Profesional",
+      "proyecto_padre": null,
+      "progreso": 0.35
+    },
+    {
+      "id": "b2ca2a97-94ea-4114-9850-6e1aa8ac24af",
+      "nombre": "Desarrollo Personal",
+      "descripcion": "Tareas de crecimiento personal",
+      "area": "Personal",
+      "proyecto_padre": null,
+      "progreso": 0.6
+    }
+  ],
+  "habitos": [
+    {
+      "id": "76b98b6f-5bed-40aa-94e2-759ebeff8e81",
+      "nombre": "MeditaciÃ³n",
+      "tipo": "bienestar",
+      "objetivo": "Meditar 10 minutos diariamente",
+      "racha_actual": 12,
+      "registros": []
+    },
+    {
+      "id": "a71364c4-f81b-469a-8a76-817f85dfedf5",
+      "nombre": "Escritura de diario",
+      "tipo": "reflexiÃ³n",
+      "objetivo": "Escribir en diario antes de dormir",
+      "racha_actual": 5,
+      "registros": []
+    },
+    {
+      "id": "b3520b4d-7927-468b-b9e5-e5e16a92f782",
+      "nombre": "RevisiÃ³n semanal",
+      "tipo": "planificaciÃ³n",
+      "objetivo": "Hacer revisiÃ³n semanal los domingos",
+      "racha_actual": 8,
+      "registros": []
+    }
+  ],
+  "reviews": [
+    {
+      "id": "15cd28df-6e6c-42d1-9977-5f2a8bc4a6c2",
+      "tipo": "diaria",
+      "fecha": "2026-05-05",
+      "logros": [
+        "CompletÃ© el ejercicio matutino",
+        "TerminÃ© la propuesta"
+      ],
+      "dificultades": [
+        "Interrupciones del equipo",
+        "Falta de concentraciÃ³n"
+      ]
+    },
+    {
+      "id": "92451ce7-ddf0-42aa-a1a1-e2108a92f736",
+      "tipo": "semanal",
+      "fecha": "2026-05-03",
+      "logros": [
+        "CompletÃ© 3 proyectos importantes",
+        "MejorÃ© la productividad 20%"
+      ],
+      "dificultades": [
+        "Sobrecarga de tareas",
+        "GestiÃ³n del tiempo"
+      ]
+    }
+  ],
+  "bloques": [],
+  "inbox_items": [],
+  "settings": {}
+}
